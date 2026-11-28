@@ -1,9 +1,9 @@
-import Header from "./demo/Header";
+import Navigation from "./demo/Navigation";
 
 const App = () => {
   return (
     <div>
-      <Header/>
+      <Navigation/>
     </div>
   );
 };
