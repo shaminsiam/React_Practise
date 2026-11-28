@@ -1,17 +1,27 @@
-import Navigation from "./demo/Navigation";
-import HeroArea  from "./demo/HeroArea";
-import MainSection from "./demo/MainSection";
-import Footer from "./demo/Footer";
+import Arrays from "./demo/Products";
 
 const App = () => {
-  return (
-    <div>
-      <Navigation/>
-      <HeroArea/>
-      <MainSection/>
-      <Footer/>
-    </div>
-  );
+
+    const arrays = [
+      { name: 'Nokia', price: 20000 },
+      { name: 'Samsung', price: 30000 },
+      { name: 'iphone', price: 50000 }
+    ];
+
+    const forAlert = () =>{
+        alert('Alerting')
+    }
+
+    return (
+        <div>
+          {
+            arrays.map((array, index) => (
+              <Arrays key={index} array={array}
+              alert = {forAlert} />
+            ))
+          }
+        </div>
+    );
 };
 
 export default App;
