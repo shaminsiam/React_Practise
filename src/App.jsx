@@ -26,6 +26,10 @@ const App = () => {
           <button onClick={decreaseHabdle}>
             Decrease
           </button>
+
+          <h2>Price:{price} </h2>
+          <p>Price:{price} </p>
+          <h4>Price :{price} </h4>
         </div>
     );
 };
