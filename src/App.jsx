@@ -1,22 +1,30 @@
 // import Arrays from "./demo/Products";
 
-import { useState } from "react";
+import { useEffect, useState } from "react";
+
 
 
 const App = () => {
   const [count, setCount] = useState(0);
 
-  const increase = () => {
-    setCount(count+1);
-  };
+  useEffect(()=>{
+    alert('Alerting');
+  },[])
+
+  useEffect(()=>{
+    alert('Count state was changed');
+  },[count])
+
+  const updateCounter = () => {
+    setCount(count+1)
+  }
 
 
     return (
       <div>
-          <h1>Count: {count} </h1>
-
-          <button onClick={increase}>
-            Increase
+          <h1>Steps: {count} </h1>
+          <button onClick={updateCounter}>
+            Steps
           </button>
         </div>
     );
