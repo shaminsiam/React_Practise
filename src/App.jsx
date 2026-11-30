@@ -1,31 +1,32 @@
 // import Arrays from "./demo/Products";
 
 import { useEffect, useState } from "react";
+import SingleUserData from "./demo/SingleUserData";
 
 
 
 const App = () => {
-  const [count, setCount] = useState(0);
+  const [allData, setAllData] = useState([]);
+  
 
   useEffect(()=>{
-    alert('Alerting');
+    fetch('https://jsonplaceholder.typicode.com/users')
+    .then(res => res.json())
+    .then(data => setAllData(data))
   },[])
 
-  useEffect(()=>{
-    alert('Count state was changed');
-  },[count])
-
-  const updateCounter = () => {
-    setCount(count+1)
-  }
+  
 
 
     return (
       <div>
-          <h1>Steps: {count} </h1>
-          <button onClick={updateCounter}>
-            Steps
-          </button>
+          <h1> Data: {allData.length} </h1>
+          {
+            allData.map(singleData => <SingleUserData
+            key = {singleData.id}
+            singleData = {singleData}
+            />)
+          }
         </div>
     );
   };
