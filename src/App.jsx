@@ -3,35 +3,24 @@
 import { useState } from "react";
 
 
-
 const App = () => {
+  const [count, setCount] = useState(0);
 
-  const [price, setPrice] = useState(20);
-
-  const increaseHandle = () => {
-    setPrice(price + 1);
+  const increase = () => {
+    setCount(count+1);
   };
 
-  const decreaseHabdle = () => {
-    setPrice(price - 1);
-  };
 
     return (
       <div>
-          <h1>Price:{price}</h1>
-          <button onClick={increaseHandle}>
+          <h1>Count: {count} </h1>
+
+          <button onClick={increase}>
             Increase
           </button>
-
-          <button onClick={decreaseHabdle}>
-            Decrease
-          </button>
-
-          <h2>Price:{price} </h2>
-          <p>Price:{price} </p>
-          <h4>Price :{price} </h4>
         </div>
     );
-};
+  };
+
 
 export default App;
