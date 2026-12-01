@@ -19,7 +19,7 @@ const App = () => {
 
 
     return (
-      <div>
+      <div className="grid grid-cols-3 gap-3">
           <h1> Data: {allData.length} </h1>
           {
             allData.map(singleData => <SingleUserData
