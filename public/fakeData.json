@@ -1,0 +1,82 @@
+[
+  {
+    "id": 1,
+    "name": "Rahim Ahmed",
+    "age": 24,
+    "profession": "Web Developer",
+    "email": "rahim@example.com",
+    "phone": "+8801712345678"
+  },
+  {
+    "id": 2,
+    "name": "Karim Hasan",
+    "age": 28,
+    "profession": "Software Engineer",
+    "email": "karim@example.com",
+    "phone": "+8801812345679"
+  },
+  {
+    "id": 3,
+    "name": "Nusrat Jahan",
+    "age": 22,
+    "profession": "UI/UX Designer",
+    "email": "nusrat@example.com",
+    "phone": "+8801912345680"
+  },
+  {
+    "id": 4,
+    "name": "Sadia Islam",
+    "age": 26,
+    "profession": "Graphic Designer",
+    "email": "sadia@example.com",
+    "phone": "+8801612345681"
+  },
+  {
+    "id": 5,
+    "name": "Tanvir Hossain",
+    "age": 30,
+    "profession": "Data Analyst",
+    "email": "tanvir@example.com",
+    "phone": "+8801512345682"
+  },
+  {
+    "id": 6,
+    "name": "Fahim Chowdhury",
+    "age": 25,
+    "profession": "Frontend Developer",
+    "email": "fahim@example.com",
+    "phone": "+8801712345683"
+  },
+  {
+    "id": 7,
+    "name": "Ayesha Rahman",
+    "age": 23,
+    "profession": "Digital Marketer",
+    "email": "ayesha@example.com",
+    "phone": "+8801812345684"
+  },
+  {
+    "id": 8,
+    "name": "Sakib Mahmud",
+    "age": 27,
+    "profession": "Backend Developer",
+    "email": "sakib@example.com",
+    "phone": "+8801912345685"
+  },
+  {
+    "id": 9,
+    "name": "Mim Akter",
+    "age": 21,
+    "profession": "Student",
+    "email": "mim@example.com",
+    "phone": "+8801612345686"
+  },
+  {
+    "id": 10,
+    "name": "Arif Hossain",
+    "age": 29,
+    "profession": "Network Engineer",
+    "email": "arif@example.com",
+    "phone": "+8801512345687"
+  }
+]

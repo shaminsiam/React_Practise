@@ -1,31 +1,32 @@
 // import Arrays from "./demo/Products";
 
 import { useEffect, useState } from "react";
-import SingleUserData from "./demo/SingleUserData";
+import SingleFakeData from "./demo/SingleFakeData";
+
 
 
 
 const App = () => {
-  const [allData, setAllData] = useState([]);
+  const [fakeData, setFakeData] = useState([]);
   
 
   useEffect(()=>{
-    fetch('https://jsonplaceholder.typicode.com/users')
+    fetch('fakeData.json')
     .then(res => res.json())
-    .then(data => setAllData(data))
+    .then(data => setFakeData(data))
   },[])
-
-  
 
 
     return (
-      <div className="grid grid-cols-3 gap-3">
-          <h1> Data: {allData.length} </h1>
+      <div>
+          Data Length : {fakeData.length}
           {
-            allData.map(singleData => <SingleUserData
-            key = {singleData.id}
-            singleData = {singleData}
-            />)
+           fakeData.map(singleData =>(
+            <SingleFakeData
+            key={singleData.id}
+            singleData={singleData}
+            />
+           ))
           }
         </div>
     );
