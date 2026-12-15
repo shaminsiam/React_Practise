@@ -1,36 +1,30 @@
-// import Arrays from "./demo/Products";
+import { BrowserRouter, Routes, Route } from "react-router-dom";
 
-import { useEffect, useState } from "react";
-import SingleFakeData from "./demo/SingleFakeData";
-
-
+import Home from "./pages/Home";
+import About from "./pages/About";
+import Contact from "./pages/Contact";
+import Login from "./pages/Login";
 
 
 const App = () => {
-  const [fakeData, setFakeData] = useState([]);
-  
+  return (
+    <BrowserRouter>
 
-  useEffect(()=>{
-    fetch('fakeData.json')
-    .then(res => res.json())
-    .then(data => setFakeData(data))
-  },[])
+    <Routes>
 
+    <Route path="/" element={<Home/>}/>
+    <Route path="/about" element={<About/>}/>
+    <Route path="/contact" element={<Contact/>}/>
+    <Route path="/login" element={<Login/>}/>
 
-    return (
-      <div>
-          Data Length : {fakeData.length}
-          {
-           fakeData.map(singleData =>(
-            <SingleFakeData
-            key={singleData.id}
-            singleData={singleData}
-            />
-           ))
-          }
-        </div>
-    );
-  };
-
+    </Routes>
+    </BrowserRouter>
+  );
+};
 
 export default App;
+
+
+
+
+
